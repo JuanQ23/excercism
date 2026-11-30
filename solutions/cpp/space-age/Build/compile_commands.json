@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/Users/juanq/excercism/solutions/cpp/space-age/Build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe   -g -std=c++17 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles\\space-age.dir\\space_age_test.cpp.obj -c C:\\Users\\juanq\\excercism\\solutions\\cpp\\space-age\\space_age_test.cpp",
+  "file": "C:/Users/juanq/excercism/solutions/cpp/space-age/space_age_test.cpp",
+  "output": "CMakeFiles/space-age.dir/space_age_test.cpp.obj"
+},
+{
+  "directory": "C:/Users/juanq/excercism/solutions/cpp/space-age/Build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe   -g -std=c++17 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles\\space-age.dir\\space_age.cpp.obj -c C:\\Users\\juanq\\excercism\\solutions\\cpp\\space-age\\space_age.cpp",
+  "file": "C:/Users/juanq/excercism/solutions/cpp/space-age/space_age.cpp",
+  "output": "CMakeFiles/space-age.dir/space_age.cpp.obj"
+},
+{
+  "directory": "C:/Users/juanq/excercism/solutions/cpp/space-age/Build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe   -g -std=c++17 -Wall -Wextra -Wpedantic -Werror -o CMakeFiles\\space-age.dir\\test\\tests-main.cpp.obj -c C:\\Users\\juanq\\excercism\\solutions\\cpp\\space-age\\test\\tests-main.cpp",
+  "file": "C:/Users/juanq/excercism/solutions/cpp/space-age/test/tests-main.cpp",
+  "output": "CMakeFiles/space-age.dir/test/tests-main.cpp.obj"
+}
+]
