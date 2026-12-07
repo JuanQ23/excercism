@@ -1,0 +1,2 @@
+# Hashes of file build rules.
+552338b35e55c12684d14a11079cd5bf CMakeFiles/test_pangram
